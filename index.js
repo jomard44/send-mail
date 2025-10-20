@@ -1,6 +1,8 @@
 import express from "express";
 import nodemailer from "nodemailer";
 import cors from "cors";
+import dotenv from "dotenv"
+dotenv.config()
 
 const app = express();
 app.use(express.json());
@@ -13,8 +15,8 @@ app.post("/send", async (req, res) => {
     const transporter = nodemailer.createTransport({
       service: "gmail",
       auth: {
-        user: "youremail@gmail.com",
-        pass: "your_app_password"
+        user: process.env.EMAIL,
+        pass: process.env.PASSWORD
       }
     });
 
