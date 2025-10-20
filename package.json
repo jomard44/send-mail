@@ -1,0 +1,27 @@
+{
+  "name": "send-mail",
+  "version": "1.0.0",
+  "description": "rescive form data without the backend",
+  "main": "index.js",
+  "scripts": {
+    "dev":"nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jomard44/send-mail.git"
+  },
+  "author": "Jomard Ali",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jomard44/send-mail/issues"
+  },
+  "homepage": "https://github.com/jomard44/send-mail#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.9"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
